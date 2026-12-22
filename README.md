@@ -4,7 +4,7 @@
 
 <h1 align="center">Coda for Windows</h1>
 
-<p align="center"><strong>把 Coda 的逐字歌词、流光封面和插件体验带到 Windows 桌面。</strong></p>
+<p align="center"><strong>Coda 的非官方 Windows 移植版</strong></p>
 <p align="center">
   <a href="https://github.com/Wow-CaiCai/Coda">上游项目</a> ·
   <a href="PluginSDK/README.md">插件 SDK</a> ·
